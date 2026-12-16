@@ -1,10 +1,11 @@
 # Fearlix-OS &nbsp; [![bluebuild build badge](https://github.com/Fearlix-SRL/fearlixOS/actions/workflows/build.yml/badge.svg)](https://github.com/Fearlix-SRL/fearlixOS/actions/workflows/build.yml)
 
-Custom Fedora Silverblue image by Fearlix SRL, built with [BlueBuild](https://blue-build.org/) on top of `ghcr.io/ublue-os/silverblue-main`.
+Custom Fedora Silverblue image by Fearlix SRL, built with [BlueBuild](https://blue-build.org/) on top of `ghcr.io/ublue-os/silverblue-main` (based on Fedora Remix Atomic Desktops since December 2026).
 
 It adds, among other things:
 
-- GNOME extensions (Pop Shell, GSConnect, Blur my Shell, Caffeine, Color Picker, User Themes, Dash to Dock)
+- Firefox (RPM), no longer bundled in the base image
+- GNOME extensions (Background Logo, Pop Shell, GSConnect, Blur my Shell, Caffeine, Color Picker, User Themes, Dash to Dock)
 - Distrobox, Starship, Neovim, Alacritty, Btrfs Assistant, Vorta
 - virtualization tools (libvirt, QEMU/KVM, virt-manager)
 - FiraMono Nerd Font
